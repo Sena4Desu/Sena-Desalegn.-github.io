@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: url('https://images.unsplash.com/photo-1581090700227-1e8c8c8b9b9c') no-repeat center center/cover;
+            color: white;
+        }
+
+        /* NAVBAR */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(0,0,0,0.7);
+            padding: 15px 50px;
+        }
+
+        nav h2 {
+            color: #ffb6c1;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+        }
+
+        nav ul li {
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #ffb6c1;
+        }
+
+        /* HEADER */
+        .header {
+            text-align: center;
+            padding: 100px 20px;
+            background: rgba(0,0,0,0.5);
+        }
+
+        .header h1 {
+            font-size: 40px;
+        }
+
+        .header p {
+            margin-top: 10px;
+            font-size: 18px;
+        }
+
+        /* SECTIONS */
+        section {
+            padding: 50px;
+            background: rgba(0,0,0,0.6);
+            margin: 20px;
+            border-radius: 10px;
+        }
+
+        h2 {
+            color: #ffb6c1;
+            margin-bottom: 15px;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        /* TABLE */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        table, th, td {
+            border: 1px solid white;
+        }
+
+        th, td {
+            padding: 10px;
+            text-align: center;
+        }
+
+        /* BUTTON */
+        button {
+            padding: 10px 20px;
+            background: #ffb6c1;
+            border: none;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        button:hover {
+            background: #ff69b4;
+        }
+
+        /* FOOTER */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: rgba(0,0,0,0.7);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <nav>
+        <h2>My Portfolio</h2>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#hobbies">Hobbies</a></li>
+            <li><a href="#schedule">Schedule</a></li>
+        </ul>
+    </nav>
+
+    <!-- HEADER -->
+    <div class="header">
+        <h1>Hello, I'm a Female IT Student 👩‍💻</h1>
+        <p>Passionate about technology, coding, and innovation</p>
+        <button onclick="showMessage()">Click Me</button>
+    </div>
+
+    <!-- ABOUT -->
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            My name is ________. I am a passionate Information Technology student. 
+            I enjoy building websites, learning programming, and exploring new technologies.
+        </p>
+    </section>
+
+    <!-- HOBBIES -->
+    <section id="hobbies">
+        <h2>My Hobbies</h2>
+        <ul>
+            <li>💻 Coding</li>
+            <li>📚 Reading Tech Books</li>
+            <li>🎵 Listening to Music</li>
+        </ul>
+    </section>
+
+    <!-- SCHEDULE -->
+    <section id="schedule">
+        <h2>My Weekly Schedule</h2>
+        <table>
+            <tr>
+                <th>Day</th>
+                <th>Course</th>
+                <th>Time</th>
+            </tr>
+            <tr>
+                <td>Monday</td>
+                <td>HTML Basics</td>
+                <td>9:00 AM</td>
+            </tr>
+            <tr>
+                <td>Wednesday</td>
+                <td>Programming</td>
+                <td>11:00 AM</td>
+            </tr>
+            <tr>
+                <td>Saturday</td>
+                <td>Database Systems</td>
+                <td>2:00 PM</td>
+            </tr>
+        </table>
+    </section>
+
+    <!-- FAVORITE WEBSITE -->
+    <section>
+        <h2>My Favorite Website</h2>
+        <p>Visit <a href="https://www.w3schools.com" target="_blank" style="color:#ffb6c1;">W3Schools</a> to learn coding.</p>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Female IT Student Portfolio</p>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script>
+        function showMessage() {
+            alert("Welcome to my portfolio! 😊");
+        }
+    </script>
+
+</body>
+</html>
